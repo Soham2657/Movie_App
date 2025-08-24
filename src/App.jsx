@@ -5,7 +5,7 @@ import SearchBar from "./components/SearchBar.jsx";
 import MovieList from "./components/MovieList.jsx";
 import Trending from "./components/TrendngMovies.jsx";
 import Footer from "./components/Footer.jsx";
-
+//testing for git
 export default function App() {
   const [search, setSearch] = useState("");
   return (
