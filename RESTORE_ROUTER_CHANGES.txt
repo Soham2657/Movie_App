@@ -1,0 +1,10 @@
+Router-related files reverted:
+- App.jsx restored to pre-router single-page version with search state.
+- Navbar.jsx restored to non-Link version.
+- Home.jsx and TrendingPage.jsx still exist (not imported). You can delete them if unwanted.
+- react-router-dom dependency still in package.json (safe to remove and reinstall).
+
+To fully remove router dependency:
+1. Delete Home.jsx and TrendingPage.jsx (optional).
+2. Remove the "react-router-dom" line from package.json dependencies.
+3. Run: npm install
